@@ -1,4 +1,4 @@
-# 🛡️ DeepShield — AI Deepfake Detection System
+<img width="1829" height="916" alt="image" src="https://github.com/user-attachments/assets/ef27a8c6-b3cc-481b-b694-d6c6e210d437" /># 🛡️ DeepShield — AI Deepfake Detection System
 > BTech AI Project | Deep Learning + Computer Vision
 
 ---
@@ -97,6 +97,16 @@ deepfake_detector/
 ```
 
 ---
+## 📸 Project Screenshots
+
+### 🔹 Home Interface
+<img width="1829" height="916" alt="image" src="https://github.com/user-attachments/assets/2bd115fb-179b-470d-a484-d742fc3ebee1" />
+### 🔹 Detection Output
+<img width="1815" height="922" alt="image" src="https://github.com/user-attachments/assets/5506d6e8-ccbd-447e-9b23-06af0412eb2c" />
+<img width="1854" height="917" alt="image" src="https://github.com/user-attachments/assets/ccd6d2ac-fc83-4bc9-a79c-0db12285014b" />
+<img width="1828" height="919" alt="image" src="https://github.com/user-attachments/assets/87a98c70-4827-46d8-8e2b-416487f4e841" />
+
+
 
 ## 📚 References
 
